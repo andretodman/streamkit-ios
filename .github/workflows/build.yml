@@ -8,7 +8,7 @@ jobs:
       - name: Build
         run: |
           set -o pipefail
-          xcodebuild build -scheme PubfuseStreamKit -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO | tee build.log
+          xcodebuild build -scheme PubfuseStreamKit -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log
       - name: Show the errors on the run page
         if: failure()
         run: grep -E 'error:|fatal' build.log | sort -u | head -9 | sed 's/^/::error::/'
