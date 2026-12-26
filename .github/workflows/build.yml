@@ -4,6 +4,11 @@ jobs:
   build:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: xcodebuild -list
-      - run: xcodebuild build -scheme PubfuseStreamKit -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO
+      - uses: actions/checkout@v5
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild build -scheme PubfuseStreamKit -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO | tee build.log
+      - name: Show the errors on the run page
+        if: failure()
+        run: grep -E 'error:|fatal' build.log | sort -u | head -9 | sed 's/^/::error::/'
