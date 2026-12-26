@@ -1,0 +1,9 @@
+name: Build
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcodebuild -list
+      - run: xcodebuild build -scheme PubfuseStreamKit -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO
