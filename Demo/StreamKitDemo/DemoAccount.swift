@@ -25,6 +25,8 @@ struct DemoAccount {
     /// Stream Kit accounts belong to this Pubfuse app. It is a public id, not a secret.
     private static let pubfuseApp = "28a7285b-dae4-4c02-9ef4-b0e313a0f04d"
 
+    private struct Failure: Decodable { let error: String? }
+
     var signedIn: Bool { Login.token != nil }
     func signOut() { Login.token = nil }
 
@@ -80,7 +82,6 @@ struct DemoAccount {
         let code = (response as? HTTPURLResponse)?.statusCode ?? 0
         if code == 401, signedIn { signOut(); throw Problem.signedOut }
         guard (200..<300).contains(code) else {
-            struct Failure: Decodable { let error: String? }
             let reason = try? JSONDecoder().decode(Failure.self, from: data).error
             throw Problem.message(reason ?? "Stream Kit answered with error \(code).")
         }
