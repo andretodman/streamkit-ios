@@ -9,6 +9,10 @@ jobs:
         run: |
           set -o pipefail
           xcodebuild build -scheme streamkit-ios -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log
+      - name: Build the demo app
+        run: |
+          set -o pipefail
+          xcodebuild build -project Demo/StreamKitDemo.xcodeproj -scheme StreamKitDemo -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO 2>&1 | tee -a build.log
       - name: Show the errors on the run page
         if: failure()
         run: grep -E 'error:|fatal' build.log | sort -u | head -9 | sed 's/^/::error::/'

@@ -2,6 +2,14 @@
 
 Live video and audio rooms for iPhone and iPad apps, on [Pubfuse Stream Kit](https://streamkit.pubfuse.com). iOS 15 or later.
 
+## Try the demo app
+
+Open `Demo/StreamKitDemo.xcodeproj` in Xcode 16 or later, choose your team under Signing, and run it on your iPhone. Sign in with a free [Stream Kit account](https://streamkit.pubfuse.com/signup), press **Go live**, and send someone a watch link. There is nothing to configure.
+
+The Simulator has no camera, so it can watch but not show video of its own.
+
+Start your own app from it: `DemoModel.swift` joins the room and `RoomView.swift` shows the video. `DemoAccount.swift` is the only demo-only file. In your app, your server does that job.
+
 ## Install
 
 In Xcode: File > Add Package Dependencies, then enter `https://github.com/andretodman/streamkit-ios` and add `PubfuseStreamKit`.

@@ -1,0 +1,56 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		D0000000000000000000000A /* PubfuseStreamKit in Frameworks */ = {isa = PBXBuildFile; productRef = D0000000000000000000000B /* PubfuseStreamKit */; };
+		D00000000000000000000001 /* StreamKitDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StreamKitDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D00000000000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D00000000000000000000003 /* StreamKitDemo */ = {isa = PBXFileSystemSynchronizedRootGroup; path = StreamKitDemo; sourceTree = "<group>"; };
+		D00000000000000000000004 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (D0000000000000000000000A /* PubfuseStreamKit in Frameworks */, ); runOnlyForDeploymentPostprocessing = 0; };
+		D00000000000000000000005 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D00000000000000000000006 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D00000000000000000000007 = {isa = PBXGroup; children = (D00000000000000000000003 /* StreamKitDemo */, D00000000000000000000002 /* Info.plist */, D00000000000000000000008 /* Products */, ); sourceTree = "<group>"; };
+		D00000000000000000000008 /* Products */ = {isa = PBXGroup; children = (D00000000000000000000001 /* StreamKitDemo.app */, ); name = Products; sourceTree = "<group>"; };
+		D00000000000000000000009 /* StreamKitDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D00000000000000000000010 /* Build configuration list for PBXNativeTarget "StreamKitDemo" */;
+			buildPhases = (D00000000000000000000005 /* Sources */, D00000000000000000000004 /* Frameworks */, D00000000000000000000006 /* Resources */, );
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (D00000000000000000000003 /* StreamKitDemo */, );
+			name = StreamKitDemo;
+			packageProductDependencies = (D0000000000000000000000B /* PubfuseStreamKit */, );
+			productName = StreamKitDemo;
+			productReference = D00000000000000000000001 /* StreamKitDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D0000000000000000000000C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; };
+			buildConfigurationList = D00000000000000000000011 /* Build configuration list for PBXProject "StreamKitDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = D00000000000000000000007;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (D0000000000000000000000D /* XCLocalSwiftPackageReference ".." */, );
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D00000000000000000000008 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (D00000000000000000000009 /* StreamKitDemo */, );
+		};
+		D00000000000000000000012 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ENABLE_TESTABILITY = YES; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; DEBUG_INFORMATION_FORMAT = dwarf; }; name = Debug; };
+		D00000000000000000000013 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {SWIFT_COMPILATION_MODE = wholemodule; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 16.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; VALIDATE_PRODUCT = YES; }; name = Release; };
+		D00000000000000000000014 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "Stream Kit Demo"; INFOPLIST_KEY_NSCameraUsageDescription = "Your camera is used when you go live or join a room with your camera."; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Your microphone is used when you go live or join a room with your camera."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.pubfuse.streamkit.demo; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; }; name = Debug; };
+		D00000000000000000000015 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; MARKETING_VERSION = 1.0.0; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_FILE = Info.plist; INFOPLIST_KEY_CFBundleDisplayName = "Stream Kit Demo"; INFOPLIST_KEY_NSCameraUsageDescription = "Your camera is used when you go live or join a room with your camera."; INFOPLIST_KEY_NSMicrophoneUsageDescription = "Your microphone is used when you go live or join a room with your camera."; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER = com.pubfuse.streamkit.demo; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_EMIT_LOC_STRINGS = YES; }; name = Release; };
+		D00000000000000000000010 /* Build configuration list for PBXNativeTarget "StreamKitDemo" */ = {isa = XCConfigurationList; buildConfigurations = (D00000000000000000000014 /* Debug */, D00000000000000000000015 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		D00000000000000000000011 /* Build configuration list for PBXProject "StreamKitDemo" */ = {isa = XCConfigurationList; buildConfigurations = (D00000000000000000000012 /* Debug */, D00000000000000000000013 /* Release */, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		D0000000000000000000000D /* XCLocalSwiftPackageReference ".." */ = {isa = XCLocalSwiftPackageReference; relativePath = ..; };
+		D0000000000000000000000B /* PubfuseStreamKit */ = {isa = XCSwiftPackageProductDependency; productName = PubfuseStreamKit; };
+	};
+	rootObject = D0000000000000000000000C /* Project object */;
+}
